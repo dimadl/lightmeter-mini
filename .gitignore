@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# KiCad — auto-generated, not version controlled
+fp-info-cache
+*.kicad_prl
+
+# KiCad — lock files (open project indicator)
+*.lck
+~*.kicad_sch
+~*.kicad_pcb
+
+# KiCad — automatic backups (can be regenerated)
+*-backups/
+
+# Editor swap / temp files
+.*.swp
+*.bak
+*.tmp
+
+# Firmware build artifacts (for future ESP-IDF / Arduino build)
+firmware/build/
+firmware/.pio/
+firmware/.cache/
+firmware/managed_components/
+firmware/dependencies.lock
+
+# Python (if any scripting tools are added)
+__pycache__/
+*.pyc
+*.pyo
