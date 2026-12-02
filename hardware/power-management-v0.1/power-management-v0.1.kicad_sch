@@ -8297,7 +8297,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "0.1uF"
 			(at 361.95 45.7199 0)
 			(effects
 				(font
@@ -11601,7 +11601,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "0.1uF"
 			(at 205.74 191.7699 0)
 			(effects
 				(font
@@ -13702,7 +13702,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF"
+		(property "Value" "10uF"
 			(at 350.52 45.7199 0)
 			(effects
 				(font
@@ -15288,7 +15288,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "0.1uF"
 			(at 443.23 71.1199 0)
 			(effects
 				(font
