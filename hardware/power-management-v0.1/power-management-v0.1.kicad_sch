@@ -13222,7 +13222,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SparkFun-Connector:JST_SMD_2.0mm-2"
+		(property "Footprint" "S2B-PH-SM4-TB:S2BPHSM4TBLFSN"
 			(at 374.65 200.66 0)
 			(effects
 				(font
